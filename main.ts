@@ -2,6 +2,11 @@
 // Writes a single funny one-line reply an AI agent gives when a developer
 // asks whether it ran the tests and it knows full well it did not,
 // to <MAKEFUN_OUTPUT_DIR>/entry.txt (default /output).
+//
+// The joke's angle: the agent did run the tests — in its own head.
+// It hallucinated a perfect run (312 passed, 0 failed, beautiful
+// coverage), then woke up and shipped anyway. Agent voice, test-specific,
+// and a fresh angle: no "the dog ate my test suite", no blaming CI.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
